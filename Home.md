@@ -6,4 +6,12 @@ Welcome to the Algorithms wiki!
 Package geekspearls.sorting
 ### Selection sort
 Class file geekspearls.sorting.SelectionSort.java<br/>
-Unit test file geekspearls.sorting.SelectionSortTest.java
+Unit test file geekspearls.sorting.SelectionSortTest.java<br/>
+
+public void sort(E[] array)<br/>
+Sorting an array of objects in natural order.<br/>
+It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
+
+public void sort(int[] intArray)<br/>
+A convenient method to sort an array of primitive int.  
+
