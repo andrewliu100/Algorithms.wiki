@@ -1,4 +1,4 @@
-Welcome to the Algorithms wiki!
+Welcome to the Algorithms wiki! This is JAVA implementation of various algorithms.
 
 # Available algorithms
 
