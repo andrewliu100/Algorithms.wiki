@@ -1,4 +1,4 @@
-Welcome to the Algorithms wiki! This is JAVA implementation of various algorithms. [TestNG](http://testng.org/doc/download.html) is required to run the unit tests in the project.
+Welcome to the Algorithms wiki! This is JAVA implementation of various algorithms. [TestNG](http://testng.org/doc/download.html) is required to run the unit tests in the project. For detailed discussion about the available algorithms, please read my blog [Geek's Pearls](http://geekspearls.blogspot.com.au/search/label/Algorithm)
 
 # Available algorithms
 
