@@ -1,4 +1,4 @@
-Welcome to the Algorithms wiki! This is JAVA implementation of various algorithms.
+Welcome to the Algorithms wiki! This is JAVA implementation of various algorithms. [TestNG](http://testng.org/doc/download.html) is required to run the unit tests in the project.
 
 # Available algorithms
 
@@ -24,5 +24,20 @@ Sorting an array of objects in natural order.<br/>
 It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
 
 public static void sort(int[] intArray)<br/>
-A convenient method to sort an array of primitive int.  
+A convenient method to sort an array of primitive int.
 
+### Merge sort
+Class file geekspearls.sorting.MergeSort.java<br/>
+Unit test file geekspearls.sorting.MergeSortTest.java<br/>
+
+public void sort(E[] array)<br/>
+Sorting an array of objects in natural order.<br/>
+It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
+
+### Quick sort
+Class file geekspearls.sorting.QuickSort.java<br/>
+Unit test file geekspearls.sorting.QuickSortTest.java<br/>
+
+public void sort(E[] array)<br/>
+Sorting an array of objects in natural order.<br/>
+It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
