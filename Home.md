@@ -41,3 +41,15 @@ Unit test file geekspearls.sorting.QuickSortTest.java<br/>
 public void sort(E[] array)<br/>
 Sorting an array of objects in natural order.<br/>
 It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
+
+### Heap sort
+Class file geekspearls.sorting.HeapSort.java<br/>
+Unit test file geekspearls.sorting.HeapSortTest.java<br/>
+
+public void sort(E[] array)<br/>
+Sorting an array of objects in natural order using PriorityQueue. It requires extra space and the space complexity is O(n).<br/>
+It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
+
+public void heapSort(E[] array)<br/>
+Sorting an array of objects in natural order by creating a heap in place. The space complexity is O(1).<br/>
+It calls compareTo method to decide the order of two objects, so the object class must implement Comparable interface.
